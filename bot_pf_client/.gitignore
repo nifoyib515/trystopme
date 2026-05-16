@@ -1,0 +1,16 @@
+.env
+!.env.example
+venv/
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+data/*.db
+!data/.gitkeep
+assets/*
+!assets/.gitkeep
+.pytest_cache/
+чатсклиентами/frontend/node_modules/
+чатсклиентами/frontend/dist/
+чатсклиентами/backend/config.json
+чатсклиентами/12311.txt

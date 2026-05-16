@@ -1,0 +1,18 @@
+# Секреты только в .env на сервере (файл не коммитить).
+# На сервере: scp -r bot_pf_client user@host:~/ && там создать .env и assets/video.mp4
+
+services:
+  bot:
+    build: .
+    container_name: bot_pf_client
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      # Ролик клади в ./assets/video.mp4 рядом с compose (на хосте)
+      BOT_VIDEO_DIR: /app/assets
+    volumes:
+      # На диске хоста: ./data/bot.db — тот же файл должен читать backend панели (BOT_PF_DB_PATH / автопоиск).
+      # Раньше был именованный volume — данные не были в каталоге проекта, панель не видела диалоги.
+      - ./data:/app/data
+      - ./assets:/app/assets

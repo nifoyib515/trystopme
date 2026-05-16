@@ -1,0 +1,7 @@
+fastapi
+python-multipart
+uvicorn[standard]
+telethon
+openai
+python-dotenv
+aiosqlite

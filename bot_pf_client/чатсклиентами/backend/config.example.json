@@ -1,0 +1,13 @@
+{
+  "OPENAI_API_KEY": "",
+  "MISTRAL_API_KEY": "",
+  "MISTRAL_MODEL": "mistral-small-latest",
+  "CEREBRAS_API_KEY": "csk-...",
+  "CEREBRAS_MODEL": "qwen-3-235b-a22b-instruct-2507",
+  "TG_API_ID": 12345,
+  "TG_API_HASH": "abc123",
+  "SECRET_KEY": "any_random_string",
+  "BOT_PF_DB_PATH": "",
+  "BOT_PF_BOT_TOKEN": "",
+  "BOT_PF_ROUTING_ADMIN_ID": ""
+}
